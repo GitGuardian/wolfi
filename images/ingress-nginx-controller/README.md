@@ -6,8 +6,8 @@ Ingress-NGINX Controller for Kubernetes
 | ------------ | --------------------------------------------------------------- |
 | latest       | ghcr.io/gitguardian/wolfi/ingress-nginx-controller:latest       |
 | latest-shell | ghcr.io/gitguardian/wolfi/ingress-nginx-controller:latest-shell |
-| 1.12         | ghcr.io/gitguardian/wolfi/ingress-nginx-controller:1.12         |
-| 1.12-shell   | ghcr.io/gitguardian/wolfi/ingress-nginx-controller:1.12-shell   |
+| 1.15         | ghcr.io/gitguardian/wolfi/ingress-nginx-controller:1.15         |
+| 1.15-shell   | ghcr.io/gitguardian/wolfi/ingress-nginx-controller:1.15-shell   |
 
 ## ✅ Verify the Provenance
 
